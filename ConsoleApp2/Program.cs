@@ -97,12 +97,25 @@ namespace FirstApplication
 
             #region Question 9
             // Given int pages = 464;, convert it into a string using ToString() and print its type using GetType() to prove it's now a string
-            int pages = 464;
-            string text = pages.ToString();
+            //int pages = 464;
+            //string text = pages.ToString();
 
-            Console.WriteLine(text);
-            Console.WriteLine(text.GetType());
-            #endregion 
+            //Console.WriteLine(text);
+            //Console.WriteLine(text.GetType());
+            #endregion
+
+
+            #region Question 10
+            //Declare int copies = 100;. Box it into an object variable, then unbox it back into a new int  variable, and print both.
+            int copies = 100;
+
+            object obj = copies;
+
+            int newCopies = (int)obj;
+
+            Console.WriteLine(obj);
+            Console.WriteLine(newCopies);
+            #endregion
 
 
         }
