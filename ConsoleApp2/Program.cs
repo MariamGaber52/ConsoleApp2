@@ -15,16 +15,23 @@ namespace FirstApplication
 
             // 1-  Create a Book class with a Title (string) and Pages (int). Create a Book object and store it in variable of type object.Print it
 
-            Book book = new Book();
-            book.Title = "C#";
-            book.Pages = 300;
+            // Book book = new Book();
+            // book.Title = "C#";
+            // book.Pages = 300;
 
-            object obj = book;
-            Console.WriteLine(obj);
+            // object obj = book;
+            //Console.WriteLine(obj);
 
             #endregion
 
+            #region Question 2 
+            // 2 - Q02.  Using the Book class above, print the result of calling ToString(), Equals() (compare book with  itself), GetHashCode(), and GetType() on book
+            Console.WriteLine(book.ToString());
+            Console.WriteLine(book.Equals(book));
+            Console.WriteLine(book.GetHashCode());
+            Console.WriteLine(book.GetType());
 
+            #endregion
         }
     }
 }
